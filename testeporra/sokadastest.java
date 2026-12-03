@@ -1,2 +1,2 @@
-public class sokadastest {sou gostodo e lindo
+public class sokadastest {oioi lindo
 }
